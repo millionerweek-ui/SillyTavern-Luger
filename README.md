@@ -6,7 +6,7 @@ Adds **Luger** to SillyTavern's Chat Completion sources.
 
 ## Requirements
 
-- SillyTavern 1.20.0 or newer. Until that release is out, use the `staging` branch. SillyTavern 1.19.1 and older have no provider API: there, connect by hand with the [setup guide](https://luger.ai/integrations/sillytavern).
+- SillyTavern 1.20.0 or newer. Until that release is out, use the `staging` branch. SillyTavern 1.19.1 and older have no provider API: the extension shows a warning there and adds nothing, so connect by hand with the [setup guide](https://luger.ai/integrations/sillytavern).
 - A Luger API key: sign in at <https://luger.ai>, then open <https://luger.ai/balance?tab=api>. Keys start with `lgr_`. A welcome balance is credited after you sign in with a confirmed email, and the API spends it the same way as a top-up. There is no subscription.
 
 ## Install
@@ -32,7 +32,7 @@ Adds **Luger** to SillyTavern's Chat Completion sources.
 
 After connecting, the list comes from `https://luger.ai/v1/models`. It also contains `luger` (an alias of `luger-v1`) and `luger-embed-small` / `luger-embed-large`, which are embedding models and do not answer chat requests.
 
-Each chat model has a context window of 1,048,576 tokens and replies up to 32,768 tokens. To set a context size above SillyTavern's default limit, tick **Unlocked** next to **Context Size**.
+Each chat model has a context window of 1,048,576 tokens and replies up to 32,768 tokens. To set a context size above SillyTavern's default limit, tick **Unlocked Context Size** above the **Context Size (tokens)** slider.
 
 ## What the extension changes
 
