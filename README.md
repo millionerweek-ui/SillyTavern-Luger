@@ -12,7 +12,7 @@ Adds **Luger** to SillyTavern's Chat Completion sources.
 ## Install
 
 1. In SillyTavern, open **Extensions > Install extension**.
-2. Paste this repository's URL and confirm.
+2. Paste `https://github.com/millionerweek-ui/SillyTavern-Luger` and confirm.
 
 ## Connect
 
