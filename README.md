@@ -19,8 +19,8 @@ Adds **Luger** to SillyTavern's Chat Completion sources.
 1. Open **API Connections** and set **API** to **Chat Completion**.
 2. Under **Chat Completion Source**, pick **Luger** in the **Custom Providers** group.
 3. Enter your API key, or pick one you saved before.
-4. Click **Connect**. `luger-v2` is preselected; choose another model if you want one.
-5. Click **Test Message**. Connect only reads the public model list and does not check the key. Test Message sends a real request with it.
+4. Click **Connect**. A wrong or revoked key is refused at this step. `luger-v2` is preselected; choose another model if you want one.
+5. Click **Test Message** to send a real request.
 
 ## Models
 
